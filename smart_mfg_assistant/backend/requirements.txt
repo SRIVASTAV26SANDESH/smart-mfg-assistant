@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+streamlit
+chromadb
+langchain
+langchain-community
+langchain-core
+requests
+pandas
+numpy
+python-multipart
+httpx
+pydantic-settings
+sentence-transformers
